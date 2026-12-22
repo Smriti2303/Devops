@@ -519,3 +519,12 @@ docker push <your-docker-username>/fastapi-app:latest`
 
 🎉 **Thank you for using the FastAPI Dockerized CI/CD App!**\
 💡 Feel free to contribute, report issues, or suggest improvements. 🚀
+
+
+## Interactive acceptance walkthrough
+
+[Open the live workbench](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=devops) · [Run the portfolio's live QA checks](https://smriti2303.github.io/smriti-portfolio/qa/index.html)
+
+Exercise sample REST calls, partial updates, validation, and response codes using the local simulation.
+
+The browser workbench uses synthetic data and simulates the listed workflows; it does not connect to production services or perform real transactions. Run `node --test workbench/test.cjs` to verify the shared local data-processing engine.
