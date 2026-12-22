@@ -1,3 +1,9 @@
+## Interactive portfolio demo
+
+[**Interactive adaptation — open in browser**](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=devops)
+
+This is a browser-only, synthetic-data demonstration of the project concept. It is not a deployment of the original backend, database or model. [View the complete project library](https://smriti2303.github.io/smriti-portfolio/#all).
+
 # 🚀 **FastAPI App with Docker and GitHub Actions CI/CD**
 
 This project is a **FastAPI application** containerized using Docker, with **GitHub Actions** for Continuous Integration and Continuous Deployment (CI/CD).
